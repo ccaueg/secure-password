@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-public class ApiController {
+public class PasswordController {
 
     @PostMapping(name = "/validate-password")
     public ResponseEntity<FailureResponse> validatePassword(@RequestBody BodyRequest request) {
