@@ -18,7 +18,7 @@ public class PasswordController {
         this.passwordService = passwordService;
     }
 
-    @PostMapping(name = "/validate-password")
+    @PostMapping("/validate-password")
     public ResponseEntity<FailureResponse> validatePassword(@RequestBody BodyRequest request) {
         List<String> failures = passwordService.validatePassword(request.password());
 
